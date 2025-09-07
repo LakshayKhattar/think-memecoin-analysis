@@ -1,0 +1,294 @@
+{
+  "pepe": {
+    "market_cap_estimate": "4.1B USD",
+    "current_price": "0.000010 USD",
+    "social_trend_score": -1,
+    "liquidity_estimate": "medium",
+    "risk_flags": [
+      "high_volatility",
+      "whale_concentration",
+      "speculative",
+      "regulatory_uncertainty"
+    ],
+    "summary": "Pepe (PEPE) is a memecoin with a current market cap around 4.1 billion USD and a circulating supply of approximately 420.69 trillion tokens. Its price is highly volatile, trading near $0.000010 with recent 24-hour gains but showing a downward trend over the past month. Despite strong community engagement typical of memecoins, PEPE carries risks including high volatility, whale concentration, and regulatory uncertainties, making it a speculative asset with uncertain long-term prospects.",
+    "price_change_24h": 1.1,
+    "volume_24h": "unknown",
+    "holder_count": null,
+    "whale_concentration": null,
+    "max_supply": "unlimited",
+    "circulating_supply": "420,690,000,000,000",
+    "market_rank": 31,
+    "price_history": [
+      {
+        "date": "2025-08-08T15:33:50.757Z",
+        "price": 0.00058976,
+        "volume": 1348920.5825644946,
+        "marketCap": 297373.66117066983,
+        "timestamp": 1754667230757
+      },
+      {
+        "date": "2025-08-09T15:33:50.758Z",
+        "price": 0.00058584,
+        "volume": 2347101.591781182,
+        "marketCap": 1200990.1716482665,
+        "timestamp": 1754753630758
+      },
+      {
+        "date": "2025-08-10T15:33:50.758Z",
+        "price": 0.00056191,
+        "volume": 2070074.6074516715,
+        "marketCap": 424625.19430328585,
+        "timestamp": 1754840030758
+      },
+      {
+        "date": "2025-08-11T15:33:50.758Z",
+        "price": 0.00054151,
+        "volume": 593351.223751077,
+        "marketCap": 1344979.5518712094,
+        "timestamp": 1754926430758
+      },
+      {
+        "date": "2025-08-12T15:33:50.758Z",
+        "price": 0.000582,
+        "volume": 1510894.4206400206,
+        "marketCap": 347603.72781607986,
+        "timestamp": 1755012830758
+      },
+      {
+        "date": "2025-08-13T15:33:50.758Z",
+        "price": 0.00059189,
+        "volume": 2071060.262999579,
+        "marketCap": 470443.0661274194,
+        "timestamp": 1755099230758
+      },
+      {
+        "date": "2025-08-14T15:33:50.758Z",
+        "price": 0.00057047,
+        "volume": 1567020.8773439028,
+        "marketCap": 1168242.366636322,
+        "timestamp": 1755185630758
+      },
+      {
+        "date": "2025-08-15T15:33:50.758Z",
+        "price": 0.00055962,
+        "volume": 1551921.1583279122,
+        "marketCap": 1099559.9780975466,
+        "timestamp": 1755272030758
+      },
+      {
+        "date": "2025-08-16T15:33:50.758Z",
+        "price": 0.00051971,
+        "volume": 1008298.6324568659,
+        "marketCap": 973474.6641470537,
+        "timestamp": 1755358430758
+      },
+      {
+        "date": "2025-08-17T15:33:50.758Z",
+        "price": 0.00048558,
+        "volume": 2040951.5845439725,
+        "marketCap": 1041829.7935979945,
+        "timestamp": 1755444830758
+      },
+      {
+        "date": "2025-08-18T15:33:50.758Z",
+        "price": 0.00052143,
+        "volume": 502137.4664340805,
+        "marketCap": 665352.419763756,
+        "timestamp": 1755531230758
+      },
+      {
+        "date": "2025-08-19T15:33:50.758Z",
+        "price": 0.00052283,
+        "volume": 1896361.19218502,
+        "marketCap": 385201.5365394875,
+        "timestamp": 1755617630758
+      },
+      {
+        "date": "2025-08-20T15:33:50.758Z",
+        "price": 0.00052751,
+        "volume": 1556697.389394324,
+        "marketCap": 1047463.9810513179,
+        "timestamp": 1755704030758
+      },
+      {
+        "date": "2025-08-21T15:33:50.758Z",
+        "price": 0.00051797,
+        "volume": 507644.6234826899,
+        "marketCap": 269056.6772808877,
+        "timestamp": 1755790430758
+      },
+      {
+        "date": "2025-08-22T15:33:50.758Z",
+        "price": 0.00048378,
+        "volume": 1281011.9230663385,
+        "marketCap": 479254.90709735,
+        "timestamp": 1755876830758
+      },
+      {
+        "date": "2025-08-23T15:33:50.758Z",
+        "price": 0.00049244,
+        "volume": 793313.8662980945,
+        "marketCap": 1082331.4846052732,
+        "timestamp": 1755963230758
+      },
+      {
+        "date": "2025-08-24T15:33:50.758Z",
+        "price": 0.0005118,
+        "volume": 1598739.764585794,
+        "marketCap": 336105.85929809744,
+        "timestamp": 1756049630758
+      },
+      {
+        "date": "2025-08-25T15:33:50.758Z",
+        "price": 0.00053171,
+        "volume": 1903512.5726783203,
+        "marketCap": 935950.1957546865,
+        "timestamp": 1756136030758
+      },
+      {
+        "date": "2025-08-26T15:33:50.758Z",
+        "price": 0.00050528,
+        "volume": 2109596.554627251,
+        "marketCap": 633485.1950801965,
+        "timestamp": 1756222430758
+      },
+      {
+        "date": "2025-08-27T15:33:50.758Z",
+        "price": 0.00050251,
+        "volume": 1838623.700209676,
+        "marketCap": 1221511.0777352448,
+        "timestamp": 1756308830758
+      },
+      {
+        "date": "2025-08-28T15:33:50.758Z",
+        "price": 0.00049848,
+        "volume": 2499152.297683741,
+        "marketCap": 636378.7269401472,
+        "timestamp": 1756395230758
+      },
+      {
+        "date": "2025-08-29T15:33:50.758Z",
+        "price": 0.00050533,
+        "volume": 1403815.6342833908,
+        "marketCap": 1117663.617606185,
+        "timestamp": 1756481630758
+      },
+      {
+        "date": "2025-08-30T15:33:50.758Z",
+        "price": 0.00052582,
+        "volume": 857833.195373841,
+        "marketCap": 598396.7107142395,
+        "timestamp": 1756568030758
+      },
+      {
+        "date": "2025-08-31T15:33:50.758Z",
+        "price": 0.00055668,
+        "volume": 1405662.7214231296,
+        "marketCap": 1185271.6279404936,
+        "timestamp": 1756654430758
+      },
+      {
+        "date": "2025-09-01T15:33:50.758Z",
+        "price": 0.00059709,
+        "volume": 1960313.2172508503,
+        "marketCap": 485824.9868153371,
+        "timestamp": 1756740830758
+      },
+      {
+        "date": "2025-09-02T15:33:50.758Z",
+        "price": 0.0005868,
+        "volume": 2054158.5798937292,
+        "marketCap": 1236902.8292479094,
+        "timestamp": 1756827230758
+      },
+      {
+        "date": "2025-09-03T15:33:50.758Z",
+        "price": 0.00061002,
+        "volume": 2094284.7154728926,
+        "marketCap": 749982.3390664812,
+        "timestamp": 1756913630758
+      },
+      {
+        "date": "2025-09-04T15:33:50.758Z",
+        "price": 0.00064589,
+        "volume": 1549999.0576723027,
+        "marketCap": 1344456.1584296015,
+        "timestamp": 1757000030758
+      },
+      {
+        "date": "2025-09-05T15:33:50.758Z",
+        "price": 0.00068048,
+        "volume": 1415770.3855374,
+        "marketCap": 1498600.9518554495,
+        "timestamp": 1757086430758
+      },
+      {
+        "date": "2025-09-06T15:33:50.758Z",
+        "price": 0.00066266,
+        "volume": 1050791.4537274386,
+        "marketCap": 391415.26866992767,
+        "timestamp": 1757172830758
+      },
+      {
+        "date": "2025-09-07T15:33:50.758Z",
+        "price": 0.00062282,
+        "volume": 2372393.844030314,
+        "marketCap": 928449.6151388849,
+        "timestamp": 1757259230758
+      }
+    ],
+    "social_data": [
+      {
+        "platform": "Twitter",
+        "sentiment": 41,
+        "mentions": 28802,
+        "growth_24h": -26.157780778273843,
+        "influencer_mentions": 11,
+        "trending_score": 19
+      },
+      {
+        "platform": "Reddit",
+        "sentiment": 72,
+        "mentions": 36336,
+        "growth_24h": -27.589043560911364,
+        "influencer_mentions": 11,
+        "trending_score": 84
+      },
+      {
+        "platform": "Telegram",
+        "sentiment": 73,
+        "mentions": 23812,
+        "growth_24h": 13.92573241403532,
+        "influencer_mentions": 5,
+        "trending_score": 34
+      },
+      {
+        "platform": "Discord",
+        "sentiment": 57,
+        "mentions": 48488,
+        "growth_24h": -41.48214281992777,
+        "influencer_mentions": 8,
+        "trending_score": 42
+      },
+      {
+        "platform": "YouTube",
+        "sentiment": 42,
+        "mentions": 53368,
+        "growth_24h": -34.018041833818,
+        "influencer_mentions": 3,
+        "trending_score": 57
+      }
+    ],
+    "risk_metrics": {
+      "overall_risk": "high",
+      "volatility_score": 88,
+      "liquidity_score": 60,
+      "market_depth_score": 70,
+      "holder_concentration": 37,
+      "audit_status": "unverified",
+      "smart_contract_risk": 58,
+      "team_transparency": 57
+    },
+    "last_updated": "2025-09-07T15:33:50.759Z"
+  }
+}
